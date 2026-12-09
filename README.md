@@ -162,7 +162,7 @@ The dashboard will open in your browser.
 
 ## 👩‍💻 Author
 
-**Amrutha Sri**  
+**A.Amrutha Sri**  
 B.Tech – Data Science  
 Aditya University
 
